@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель внедрения ИС</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Внутренний CSS: локальное оформление примера поля -->
+    <style>
+        .demo-note {
+            color: rgb(150, 25, 45);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <nav>
+            <a class="brand" href="#main-title">Внедрение ИС</a>
+            <a href="#features">Возможности</a>
+            <a href="#workflow">Как работает</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 id="main-title">Управляйте внедрением ИС в одном месте</h1>
+            <p class="intro">Внутренний инструмент для контроля проектов, сроков и блокеров.</p>
+            <a class="action" href="#features">Посмотреть возможности</a>
+        </section>
+
+        <section id="features" class="section">
+            <h2>Возможности</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Статусы</h3>
+                    <p>Общий обзор этапов внедрения.</p>
+                </article>
+                <article class="card">
+                    <h3>Сроки</h3>
+                    <p>Контроль задач и задержек.</p>
+                </article>
+                <article class="card">
+                    <h3>Отчёты</h3>
+                    <p>Сбор еженедельной информации.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="workflow" class="section">
+            <h2>Как это работает</h2>
+            <ul class="steps">
+                <li>Добавить проект внедрения.</li>
+                <li>Назначить ответственных.</li>
+                <li>Отслеживать статусы и формировать отчёт.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Пример ввода данных</h2>
+            <label for="project-name">Название проекта</label>
+            <input id="project-name" type="text" placeholder="Например, внедрение ИС">
+            <!-- Встроенный CSS: точечное переопределение цвета -->
+            <p id="demo" class="demo-note" style="color: darkred;">Поле демонстрирует состояние фокуса.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Учебный проект · Киркачев М.Е. · 2026</p>
+    </footer>
+</body>
+</html>
