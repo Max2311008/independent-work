@@ -1,0 +1,96 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #381b21;
+    background-color: #fff3f3;
+    text-align: left;
+}
+
+h1, h2 {
+    color: #8b1525;
+}
+
+header {
+    padding: 28px;
+    text-align: center;
+    background-color: #8b1525;
+    color: white;
+}
+
+#page-title {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 760px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 4px solid #b91c35;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.value {
+    margin: 10px 0;
+    font-size: 30px;
+    color: #8b1525;
+}
+
+.status {
+    color: green;
+}
+
+.warning {
+    background-color: rgb(255, 220, 225);
+    color: darkred;
+}
+
+footer {
+    padding: 16px;
+    text-align: center;
+    color: white;
+    background-color: #8b1525;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+footer {
+    margin-top: auto;
+}
+main {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 15px;
+    margin: 0 auto;
+    padding: 15px 16px;
+}
+
+.card {
+    margin: 0;
+}
