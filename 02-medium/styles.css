@@ -1,0 +1,130 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #381b21;
+    background-color: #fff3f3;
+}
+
+h1, h2, h3 {
+    color: #8b1525;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+header {
+    padding: 26px 20px;
+    text-align: center;
+    color: white;
+    background-color: #8b1525;
+}
+
+#page-title {
+    font-size: 30px;
+    color: white;
+}
+
+nav {
+    margin-top: 16px;
+}
+
+/* Селектор потомков */
+nav a {
+    display: inline-block;
+    margin: 4px 10px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ffcccc;
+    text-decoration: underline;
+}
+
+nav a:focus {
+    outline: 2px solid orange;
+}
+
+main {
+    max-width: 850px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+/* Секции */
+.section {
+    margin-bottom: 20px;
+    padding: 24px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.section h2 {
+    margin-bottom: 14px;
+    font-size: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.day, .card {
+    margin-bottom: 12px;
+    padding: 15px;
+    border-left: 4px solid #b91c35;
+    background-color: rgb(255, 230, 233);
+}
+
+.section > .card {
+    border-left-color: darkred;
+}
+
+.day:first-of-type {
+    background-color: #ffebee;
+}
+
+.card:nth-of-type(2) {
+    border-left-color: red;
+}
+
+.card h3::before {
+    content: "• ";
+    color: darkred;
+}
+
+.card p::first-line {
+    font-style: italic;
+}
+
+ul {
+    padding-left: 24px;
+}
+
+/* Дочерний селектор */
+ul > li {
+    padding: 4px 0;
+}
+
+ul > li:first-child {
+    font-weight: bold;
+}
+
+ul > li:nth-child(2) {
+    color: darkred;
+}
+
+.note {
+    margin-top: 12px;
+}
+
+footer {
+    padding: 16px;
+    text-align: center;
+    color: white;
+    background-color: #8b1525;
+}
